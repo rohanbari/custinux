@@ -1,0 +1,9 @@
+DAY 1 = Jul 10, 2026
+====================
+
+- Downloaded LFS Version 13.0-systemd from official source.
+- Studied version-check.sh and executed.
+- Coreutils was failing, I have 9.5, but it showed I don't have >= 7.0.
+  So, I commented that line of the script.
+- Installed the missing dependencies.
+- Symlink changed to /bin/bash from 'dash' of Ubuntu (default).
